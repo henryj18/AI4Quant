@@ -1,1 +1,1 @@
-### Refer to [AI4Quant](https://github.com/AI4BizTech/AI4Quant)
+### Refer to [AI4Quant](https://github.com/AI4BizTech/AI4Quant) and [QuantFinance](https://github.com/AI4BizTech/AI4Quant/tree/main/QuantFinance)
